@@ -234,26 +234,6 @@ export const MORE_GITHUB_PROJECTS: CompactRepoItem[] = [
     githubUrl: 'https://github.com/AdeebHaris/iLovePDF_Clone',
     liveUrl: 'https://i-love-pdf-clone.vercel.app',
   },
-  {
-    name: 'ProjectFair (MERN)',
-    description: 'Full-stack student project showcase platform with auth & REST API.',
-    tech: ['React', 'Node.js', 'Express', 'MongoDB'],
-    githubUrl: 'https://github.com/AdeebHaris/ProjectFair-fe',
-  },
-  {
-    name: 'Ekart Storefront',
-    description: 'Responsive e-commerce storefront with cart and product filtering.',
-    tech: ['React', 'JavaScript', 'CSS'],
-    githubUrl: 'https://github.com/AdeebHaris/Ekart',
-    liveUrl: 'https://ekart-woad-one.vercel.app',
-  },
-  {
-    name: 'MediaPlayer Full-Stack',
-    description: 'Video/audio playlist manager with persistent backend storage.',
-    tech: ['React', 'Node.js', 'Express'],
-    githubUrl: 'https://github.com/AdeebHaris/Mediaplayer-fe',
-    liveUrl: 'https://mediaplayer-fe.vercel.app',
-  },
 ];
 
 export const EXPERIENCES: ExperienceItem[] = [
