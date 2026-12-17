@@ -160,8 +160,9 @@ export const PROJECTS: ProjectItem[] = [
       'Full-stack personal book tracker and reading companion with a built-in PDF reader, reading session analytics, and AI-powered literary assistance built on an Angular 22 frontend and FastAPI + PostgreSQL backend.',
     categories: ['Full-Stack', 'AI & ML'],
     tech: ['Angular 22', 'TypeScript', 'FastAPI', 'Python', 'PostgreSQL', 'Tailwind CSS v4'],
-    highlight: 'Built-in PDF Reader & Analytics',
+    highlight: 'Live on Vercel · PDF Reader & Analytics',
     githubUrl: 'https://github.com/AdeebHaris/libris',
+    liveUrl: 'https://libris-booktracker.vercel.app',
     accent: 'plum',
   },
   {
