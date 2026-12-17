@@ -36,6 +36,7 @@ export interface ExperienceItem {
   type: 'Industry' | 'Research';
   highlights: string[];
   tech: string[];
+  certificateUrl?: string;
 }
 
 export interface EducationItem {
@@ -270,6 +271,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     organization: 'Netstratum Technologies Pvt Ltd',
     period: '05/2026 – 08/2026',
     type: 'Industry',
+    certificateUrl: '/NETSTRATUM_Internship Certificate_Adeeb P H.pdf',
     highlights: [
       'Architected CraveKart, a full-stack food ordering platform using React 19, TypeScript, Node.js, Express, and PostgreSQL.',
       'Implemented real-time order tracking powered by Server-Sent Events (SSE) and interactive Google Maps integration.',
@@ -282,6 +284,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     organization: 'NIT Calicut',
     period: '04/2025 – 06/2025',
     type: 'Research',
+    certificateUrl: '/SIP691.pdf',
     highlights: [
       'Explored an almost untouched research area: applying Graph Convolutional Networks (GCN) to approximate the NP-hard Minimum Dominating Set problem on chordal graphs, reaching 87.17% accuracy in initial experiments before internship time limits.',
       'Engineered topological graph features—clustering coefficients, maximal clique counts, triangle density, and 2-hop neighborhood metrics—for expressive message-passing node embeddings.',
@@ -293,6 +296,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     organization: 'Luminar Technolab',
     period: '04/2023 – 11/2023',
     type: 'Industry',
+    certificateUrl: '/LUMINAR.PDF',
     highlights: [
       'Developed responsive MERN & MEAN stack web applications using React and Angular paired with Node.js & Express backends.',
       'Built RESTful APIs, authentication flows, and database-backed CRUD interfaces across multiple full-stack projects.',

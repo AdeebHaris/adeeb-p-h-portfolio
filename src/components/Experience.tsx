@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { ArrowUpRight, Award } from 'lucide-react';
 import { EXPERIENCES } from '../data/portfolioData';
 
 export function Experience() {
@@ -57,9 +58,23 @@ export function Experience() {
                       </li>
                     ))}
                   </ul>
-                  <p className="font-mono text-[11px] text-zinc-500">
-                    {exp.tech.join(' · ')}
-                  </p>
+                  <div className="flex flex-wrap items-center justify-between gap-4">
+                    <p className="font-mono text-[11px] text-zinc-500">
+                      {exp.tech.join(' · ')}
+                    </p>
+                    {exp.certificateUrl && (
+                      <a
+                        href={encodeURI(exp.certificateUrl)}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-300 hover:underline shrink-0"
+                      >
+                        <Award className="w-3.5 h-3.5" />
+                        Certificate
+                        <ArrowUpRight className="w-3.5 h-3.5" />
+                      </a>
+                    )}
+                  </div>
                 </div>
               </motion.div>
             );
