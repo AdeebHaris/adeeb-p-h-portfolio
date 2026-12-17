@@ -73,7 +73,7 @@ export function Hero() {
             <div
               onMouseMove={handlePhotoMove}
               onMouseLeave={() => setCursor((prev) => ({ ...prev, active: false }))}
-              className="relative w-64 sm:w-full max-w-sm aspect-[4/4.6] overflow-hidden border border-white/15 bg-gradient-to-b from-stone-200 to-stone-300 cursor-crosshair select-none"
+              className="relative w-64 sm:w-full max-w-sm aspect-[4/4.6] overflow-hidden border border-white/15 bg-gradient-to-b from-stone-200 to-stone-300 cursor-none select-none"
             >
               <img
                 src="/avatar.png"
@@ -97,6 +97,17 @@ export function Hero() {
                 }}
                 className="absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-150"
               />
+
+              {/* Custom Glowing Spotlight Lens Cursor */}
+              {cursor.active && (
+                <div
+                  aria-hidden="true"
+                  style={{ left: `${cursor.x}%`, top: `${cursor.y}%` }}
+                  className="pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full border border-amber-400/90 shadow-[0_0_24px_rgba(251,191,36,0.45)] flex items-center justify-center"
+                >
+                  <span className="w-1.5 h-1.5 rounded-full bg-amber-300" />
+                </div>
+              )}
             </div>
           </motion.div>
         </div>
