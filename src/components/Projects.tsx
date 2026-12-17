@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
-import { ArrowUpRight, Github, Globe, Info } from 'lucide-react';
+import { ArrowUpRight, Github, Globe, Info, Lock } from 'lucide-react';
 import {
+  CLIENT_WORKS,
   PROJECTS,
   type ProjectCategory,
 } from '../data/portfolioData';
@@ -177,6 +178,50 @@ export function Projects() {
             </AnimatePresence>
           </div>
         </LayoutGroup>
+
+        {/* Freelance & Client Work (Box-Free Hairline Rows) */}
+        <div className="mt-12 space-y-4">
+          <div className="flex items-center justify-between">
+            <p className="font-mono text-xs uppercase tracking-[0.18em] text-amber-400 font-medium">
+              Freelance &amp; Client Work
+            </p>
+            <span className="font-mono text-[11px] text-zinc-500">
+              Private Builds
+            </span>
+          </div>
+
+          <div className="divide-y divide-white/10 border-y border-white/10">
+            {CLIENT_WORKS.map((work, idx) => (
+              <div
+                key={work.id}
+                className="py-5 px-2 -mx-2 hover:bg-white/[0.025] transition-colors grid md:grid-cols-12 gap-3 md:gap-6 items-center"
+              >
+                <div className="md:col-span-4 space-y-0.5">
+                  <div className="flex items-center gap-2 font-mono text-[11px] text-zinc-500">
+                    <span>0{idx + 1}</span>
+                    <span>/</span>
+                    <span className="inline-flex items-center gap-1 uppercase tracking-wider">
+                      <Lock className="w-3 h-3 text-amber-400/80" />
+                      Private E-Commerce
+                    </span>
+                  </div>
+                  <h3 className="text-lg font-bold text-white">{work.title}</h3>
+                  <p className="text-xs text-zinc-400">{work.subtitle}</p>
+                </div>
+
+                <div className="md:col-span-5">
+                  <p className="text-sm text-zinc-300 leading-relaxed">
+                    {work.description}
+                  </p>
+                </div>
+
+                <div className="md:col-span-3 md:text-right font-mono text-[11px] text-amber-300">
+                  {work.status}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

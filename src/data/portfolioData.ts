@@ -226,6 +226,34 @@ export const PROJECTS: ProjectItem[] = [
   },
 ];
 
+export interface ClientWorkItem {
+  id: string;
+  title: string;
+  subtitle: string;
+  description: string;
+  status: string;
+  liveUrl?: string;
+}
+
+export const CLIENT_WORKS: ClientWorkItem[] = [
+  {
+    id: 'ghungroo-by-lakshmi',
+    title: 'Ghungroo by Lakshmi',
+    subtitle: 'Private E-Commerce Storefront & Admin',
+    description:
+      'Custom e-commerce storefront and administrative management portal built for a private retail brand.',
+    status: 'Nearing Launch · Private Client Build',
+  },
+  {
+    id: 'soul-by-reshma',
+    title: 'Soul by Reshma',
+    subtitle: 'Private E-Commerce Platform',
+    description:
+      'Bespoke online storefront and shopping experience engineered for a private boutique brand.',
+    status: 'Nearing Launch · Private Client Build',
+  },
+];
+
 export const MORE_GITHUB_PROJECTS: CompactRepoItem[] = [
   {
     name: 'iLovePDF Clone',
