@@ -5,7 +5,7 @@ export function SkillsAndEducation() {
   return (
     <>
       {/* Skills (4-Column Architectural Hairline Grid, Zero Boxes) */}
-      <section id="skills" className="py-16 sm:py-24 border-t border-white/10 relative z-10">
+      <section id="skills" className="py-12 sm:py-16 border-t border-white/10 relative z-10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <div className="space-y-2 mb-10">
             <p className="font-mono text-xs uppercase tracking-[0.18em] text-amber-400 font-medium">
@@ -51,7 +51,7 @@ export function SkillsAndEducation() {
       </section>
 
       {/* Education (Clean Hairline Rows) */}
-      <section id="education" className="py-16 sm:py-24 border-t border-white/10 relative z-10">
+      <section id="education" className="py-12 sm:py-16 border-t border-white/10 relative z-10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <div className="space-y-2 mb-10">
             <p className="font-mono text-xs uppercase tracking-[0.18em] text-amber-400 font-medium">

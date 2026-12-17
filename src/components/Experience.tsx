@@ -3,7 +3,7 @@ import { EXPERIENCES } from '../data/portfolioData';
 
 export function Experience() {
   return (
-    <section id="experience" className="py-16 sm:py-24 border-t border-white/10 relative z-10">
+    <section id="experience" className="py-12 sm:py-16 border-t border-white/10 relative z-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="space-y-2 mb-10">
           <p className="font-mono text-xs uppercase tracking-[0.18em] text-amber-400 font-medium">

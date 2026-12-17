@@ -12,7 +12,7 @@ export function ContactFooter() {
   };
 
   return (
-    <footer id="contact" className="border-t border-white/10 py-16 sm:py-20 relative z-10">
+    <footer id="contact" className="border-t border-white/10 py-12 sm:py-16 relative z-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="grid lg:grid-cols-12 gap-10 items-start">
           {/* Left Callout */}
