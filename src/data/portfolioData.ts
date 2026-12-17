@@ -126,8 +126,9 @@ export const PROJECTS: ProjectItem[] = [
       'SSE',
       'Tailwind CSS',
     ],
-    highlight: '56,106-Vector FAISS Index',
+    highlight: 'Live on Vercel · 56,106-Vector FAISS Index',
     githubUrl: 'https://github.com/AdeebHaris/precedent-explorer',
+    liveUrl: 'https://nyayapredict-alpha.vercel.app',
     accent: 'cobalt',
   },
   {
