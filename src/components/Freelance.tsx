@@ -16,7 +16,7 @@ export function Freelance() {
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-zinc-400 max-w-md">
-            Private e-commerce platforms engineered end-to-end for independent retail brands,
+            End-to-end e-commerce platforms engineered for independent retail brands,
             currently in final pre-launch stages.
           </p>
         </div>
@@ -39,7 +39,7 @@ export function Freelance() {
                   </span>
                   <span className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-zinc-400">
                     <Lock className="w-3 h-3 text-amber-400" />
-                    Private Client Build
+                    Client Build
                   </span>
                 </div>
 
