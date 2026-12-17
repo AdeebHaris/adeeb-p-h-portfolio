@@ -110,28 +110,6 @@ export const HERO_METRICS: MetricItem[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: 'nyayapredict',
-    title: 'NyayaPredict',
-    subtitle: 'Legal Precedent Retrieval & RAG Intelligence System',
-    description:
-      'Semantic precedent retrieval engine and streaming AI legal brief synthesis for Indian court judgments. Combines a 56,106-vector FAISS index with Nomic-Embed-Text-v1.5 embeddings and Groq LLM async Server-Sent Events (SSE) streaming.',
-    categories: ['AI & ML', 'Full-Stack'],
-    tech: [
-      'Python',
-      'FastAPI',
-      'React 19',
-      'FAISS',
-      'Sentence-Transformers',
-      'Groq LLM',
-      'SSE',
-      'Tailwind CSS',
-    ],
-    highlight: 'Live on Vercel · 56,106-Vector FAISS Index',
-    githubUrl: 'https://github.com/AdeebHaris/precedent-explorer',
-    liveUrl: 'https://nyayapredict-alpha.vercel.app',
-    accent: 'cobalt',
-  },
-  {
     id: 'cravekart',
     title: 'CraveKart',
     subtitle: 'Intelligent Food Discovery & Ordering Platform',
@@ -165,6 +143,28 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: 'https://github.com/AdeebHaris/libris',
     liveUrl: 'https://libris-booktracker.vercel.app',
     accent: 'plum',
+  },
+  {
+    id: 'nyayapredict',
+    title: 'NyayaPredict',
+    subtitle: 'Legal Precedent Retrieval & RAG Intelligence System',
+    description:
+      'Semantic precedent retrieval engine and streaming AI legal brief synthesis for Indian court judgments. Combines a 56,106-vector FAISS index with Nomic-Embed-Text-v1.5 embeddings and Groq LLM async Server-Sent Events (SSE) streaming.',
+    categories: ['AI & ML', 'Full-Stack'],
+    tech: [
+      'Python',
+      'FastAPI',
+      'React 19',
+      'FAISS',
+      'Sentence-Transformers',
+      'Groq LLM',
+      'SSE',
+      'Tailwind CSS',
+    ],
+    highlight: 'Live on Vercel · 56,106-Vector FAISS Index',
+    githubUrl: 'https://github.com/AdeebHaris/precedent-explorer',
+    liveUrl: 'https://nyayapredict-alpha.vercel.app',
+    accent: 'cobalt',
   },
   {
     id: 'cm-kerala-grievance',
