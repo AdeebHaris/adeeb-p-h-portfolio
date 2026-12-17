@@ -79,7 +79,7 @@ export const HERO_METRICS: MetricItem[] = [
   {
     value: '3 Roles',
     title: 'Industry & Research Internships',
-    context: 'Full-stack product engineering, MERN/MEAN development at Luminar Technolab, and graph ML research at NIT Calicut.',
+    context: 'Netstratum Technologies Pvt Ltd, Luminar Technolab, and graph ML research at NIT Calicut.',
     tag: 'Experience',
   },
   {
@@ -239,8 +239,8 @@ export const MORE_GITHUB_PROJECTS: CompactRepoItem[] = [
 export const EXPERIENCES: ExperienceItem[] = [
   {
     role: 'Software Developer Intern',
-    organization: 'Full-Stack Product Engineering',
-    period: '05/2025 – 08/2025',
+    organization: 'Netstratum Technologies Pvt Ltd',
+    period: '05/2026 – 08/2026',
     type: 'Industry',
     highlights: [
       'Architected CraveKart, a full-stack food ordering platform using React 19, TypeScript, Node.js, Express, and PostgreSQL.',
