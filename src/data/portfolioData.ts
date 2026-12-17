@@ -284,7 +284,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     organization: 'NIT Calicut',
     period: '04/2025 – 06/2025',
     type: 'Research',
-    certificateUrl: '/SIP691.pdf',
+    certificateUrl: '/NIT_SIP691.pdf',
     highlights: [
       'Explored an almost untouched research area: applying Graph Convolutional Networks (GCN) to approximate the NP-hard Minimum Dominating Set problem on chordal graphs, reaching 87.17% accuracy in initial experiments before internship time limits.',
       'Engineered topological graph features—clustering coefficients, maximal clique counts, triangle density, and 2-hop neighborhood metrics—for expressive message-passing node embeddings.',
