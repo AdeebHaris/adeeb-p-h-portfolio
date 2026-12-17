@@ -2,6 +2,7 @@ import { DotMatrixBackground } from './components/DotMatrixBackground';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { Projects } from './components/Projects';
+import { Freelance } from './components/Freelance';
 import { Experience } from './components/Experience';
 import { SkillsAndEducation } from './components/SkillsAndEducation';
 import { ContactFooter } from './components/ContactFooter';
@@ -14,6 +15,7 @@ export function App() {
       <main>
         <Hero />
         <Projects />
+        <Freelance />
         <Experience />
         <SkillsAndEducation />
       </main>
