@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { motion } from 'framer-motion';
+import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
 import { ArrowUpRight, Github, Globe, Info } from 'lucide-react';
 import {
   MORE_GITHUB_PROJECTS,
@@ -67,31 +67,43 @@ export function Projects() {
                   key={filter}
                   type="button"
                   onClick={() => setActiveFilter(filter)}
-                  className={`pb-2.5 text-xs font-mono uppercase tracking-wider transition-all cursor-pointer border-b-2 -mb-px ${
+                  className={`relative pb-2.5 text-xs font-mono uppercase tracking-wider transition-colors cursor-pointer ${
                     active
-                      ? 'border-amber-400 text-amber-300 font-semibold'
-                      : 'border-transparent text-zinc-500 hover:text-zinc-200'
+                      ? 'text-amber-300 font-semibold'
+                      : 'text-zinc-500 hover:text-zinc-200'
                   }`}
                 >
                   {filter} <span className="text-[10px] opacity-70">({count})</span>
+                  {active && (
+                    <motion.span
+                      layoutId="projects-filter-indicator"
+                      transition={{ type: 'spring', stiffness: 420, damping: 34 }}
+                      className="absolute inset-x-0 -bottom-px h-0.5 bg-amber-400"
+                    />
+                  )}
                 </button>
               );
             })}
           </div>
         </div>
 
-        {/* Box-Free Editorial Project Rows */}
-        <div className="divide-y divide-white/10 border-y border-white/10">
-          {filteredProjects.map((project, idx) => (
-            <motion.article
-              key={project.id}
-              layout
-              initial={{ opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-40px' }}
-              transition={{ duration: 0.28, delay: idx * 0.02 }}
-              className="py-6 sm:py-7 px-2 -mx-2 hover:bg-white/[0.025] transition-colors group grid md:grid-cols-12 gap-4 md:gap-6 lg:gap-8 items-start"
-            >
+        {/* Box-Free Editorial Project Rows with Smooth Spring Reordering */}
+        <LayoutGroup>
+          <div className="divide-y divide-white/10 border-y border-white/10">
+            <AnimatePresence mode="popLayout" initial={false}>
+              {filteredProjects.map((project, idx) => (
+                <motion.article
+                  key={project.id}
+                  layout="position"
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -8 }}
+                  transition={{
+                    layout: { type: 'spring', stiffness: 320, damping: 32 },
+                    opacity: { duration: 0.2 },
+                  }}
+                  className="py-6 sm:py-7 px-2 -mx-2 hover:bg-white/[0.025] transition-colors group grid md:grid-cols-12 gap-4 md:gap-6 lg:gap-8 items-start"
+                >
               {/* Index & Title */}
               <div className="md:col-span-4 space-y-1.5">
                 <div className="flex items-center gap-3 font-mono text-[11px]">
@@ -163,8 +175,10 @@ export function Projects() {
                 )}
               </div>
             </motion.article>
-          ))}
-        </div>
+              ))}
+            </AnimatePresence>
+          </div>
+        </LayoutGroup>
 
         {/* Compact Open Source Strip (No Boxes) */}
         <div className="mt-14">
