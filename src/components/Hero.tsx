@@ -1,6 +1,6 @@
 import { useState, type MouseEvent } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowDown, FileDown } from 'lucide-react';
+import { ArrowDown, FileDown, Paintbrush } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 
 export function Hero() {
@@ -98,14 +98,14 @@ export function Hero() {
                 className="absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-150"
               />
 
-              {/* Custom Glowing Spotlight Lens Cursor */}
+              {/* Custom Paintbrush Cursor */}
               {cursor.active && (
                 <div
                   aria-hidden="true"
                   style={{ left: `${cursor.x}%`, top: `${cursor.y}%` }}
-                  className="pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full border border-amber-400/90 shadow-[0_0_24px_rgba(251,191,36,0.45)] flex items-center justify-center"
+                  className="pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-zinc-950/85 backdrop-blur-md border border-amber-400/70 shadow-lg flex items-center justify-center text-amber-300"
                 >
-                  <span className="w-1.5 h-1.5 rounded-full bg-amber-300" />
+                  <Paintbrush className="w-4 h-4 -rotate-12" />
                 </div>
               )}
             </div>
