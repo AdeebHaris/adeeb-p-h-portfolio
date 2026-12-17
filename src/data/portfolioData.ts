@@ -1,0 +1,359 @@
+export type ProjectCategory = 'AI & ML' | 'Full-Stack' | 'Research';
+
+export interface MetricItem {
+  value: string;
+  title: string;
+  context: string;
+  tag: string;
+}
+
+export interface ProjectItem {
+  id: string;
+  title: string;
+  subtitle: string;
+  description: string;
+  categories: ProjectCategory[];
+  tech: string[];
+  highlight?: string;
+  statusNote?: string;
+  githubUrl?: string;
+  liveUrl?: string;
+  accent: 'terracotta' | 'forest' | 'cobalt' | 'amber' | 'plum' | 'slate';
+}
+
+export interface CompactRepoItem {
+  name: string;
+  description: string;
+  tech: string[];
+  githubUrl: string;
+  liveUrl?: string;
+}
+
+export interface ExperienceItem {
+  role: string;
+  organization: string;
+  period: string;
+  type: 'Industry' | 'Research';
+  highlights: string[];
+  tech: string[];
+}
+
+export interface EducationItem {
+  degree: string;
+  institution: string;
+  period: string;
+  cgpa: string;
+  focus: string;
+}
+
+export interface SkillGroup {
+  title: string;
+  description: string;
+  skills: string[];
+}
+
+export const PROFILE = {
+  name: 'Adeeb P H',
+  monogram: 'A.',
+  tagline: 'M.Tech AI Graduate & Full-Stack Software Engineer',
+  headline: 'Building intelligent systems & crisp full-stack software.',
+  summary:
+    'I combine machine learning, retrieval-augmented generation, and graph neural networks with modern React, Angular, and FastAPI engineering to turn complex problems into fast, reliable products.',
+  email: 'adeebharis@gmail.com',
+  phone: '+91 9562086780',
+  phoneRaw: '9562086780',
+  github: 'https://github.com/AdeebHaris',
+  linkedin: 'https://www.linkedin.com/in/adeeb-p-h',
+  resumePath: '/ADEEB_P_H__Resume.pdf',
+  location: 'Kerala, India',
+  availability: 'Open to AI / ML & Full-Stack Roles',
+};
+
+export const HERO_METRICS: MetricItem[] = [
+  {
+    value: '9.07 / 10',
+    title: 'M.Tech AI Academic Standing',
+    context: 'Current CGPA at APJ Abdul Kalam Technological University (following 8.28 CGPA in M.Sc Computer Science).',
+    tag: 'Academics',
+  },
+  {
+    value: '3 Roles',
+    title: 'Industry & Research Internships',
+    context: 'Full-stack product engineering, MERN/MEAN development at Luminar Technolab, and graph ML research at NIT Calicut.',
+    tag: 'Experience',
+  },
+  {
+    value: '92.1%',
+    title: 'DGA Botnet Detection Accuracy',
+    context: 'Achieved using a semi-supervised Hybrid Transformer–CNN model trained on labeled and unlabeled domains.',
+    tag: 'Cybersecurity ML',
+  },
+  {
+    value: '87.17%',
+    title: 'NP-Hard GNN Approximation',
+    context: 'Initial exploration at NIT Calicut approximating Minimum Dominating Sets on chordal graphs via GCNs.',
+    tag: 'Graph Research',
+  },
+  {
+    value: '22+',
+    title: 'Public GitHub Repositories',
+    context: 'Full-stack TypeScript, React, Angular, and Python/FastAPI applications maintained on GitHub.',
+    tag: 'Open Source',
+  },
+  {
+    value: '6 Live',
+    title: 'Production Web Deployments',
+    context: 'End-to-end applications shipped to Vercel & Render featuring SSE streaming, Auth0/JWT, and PostgreSQL.',
+    tag: 'Full-Stack',
+  },
+];
+
+export const PROJECTS: ProjectItem[] = [
+  {
+    id: 'nyayapredict',
+    title: 'NyayaPredict',
+    subtitle: 'Legal Precedent Retrieval & RAG Intelligence System',
+    description:
+      'Semantic precedent retrieval engine and streaming AI legal brief synthesis for Indian court judgments. Combines a 56,106-vector FAISS index with Nomic-Embed-Text-v1.5 embeddings and Groq LLM async Server-Sent Events (SSE) streaming.',
+    categories: ['AI & ML', 'Full-Stack'],
+    tech: [
+      'Python',
+      'FastAPI',
+      'React 19',
+      'FAISS',
+      'Sentence-Transformers',
+      'Groq LLM',
+      'SSE',
+      'Tailwind CSS',
+    ],
+    highlight: '56,106-Vector FAISS Index',
+    githubUrl: 'https://github.com/AdeebHaris/precedent-explorer',
+    accent: 'cobalt',
+  },
+  {
+    id: 'cravekart',
+    title: 'CraveKart',
+    subtitle: 'Intelligent Food Discovery & Ordering Platform',
+    description:
+      'Full-stack food ordering platform featuring real-time order tracking powered by Server-Sent Events (SSE), Groq AI (Llama 3.3) recommendations, JWT & Auth0 authentication, Redux Toolkit state management, and interactive Google Maps integration.',
+    categories: ['Full-Stack', 'AI & ML'],
+    tech: [
+      'React 19',
+      'TypeScript',
+      'Express 5',
+      'PostgreSQL',
+      'Redux Toolkit',
+      'Auth0 & JWT',
+      'Google Maps',
+      'Groq AI',
+    ],
+    highlight: 'Live on Vercel · Real-Time SSE',
+    githubUrl: 'https://github.com/AdeebHaris/cravekart',
+    liveUrl: 'https://cravekart-tau.vercel.app',
+    accent: 'terracotta',
+  },
+  {
+    id: 'libris',
+    title: 'Libris',
+    subtitle: 'AI-Powered Book Tracker & Reading Companion',
+    description:
+      'Full-stack personal book tracker and reading companion with a built-in PDF reader, reading session analytics, and AI-powered literary assistance built on an Angular 22 frontend and FastAPI + PostgreSQL backend.',
+    categories: ['Full-Stack', 'AI & ML'],
+    tech: ['Angular 22', 'TypeScript', 'FastAPI', 'Python', 'PostgreSQL', 'Tailwind CSS v4'],
+    highlight: 'Built-in PDF Reader & Analytics',
+    githubUrl: 'https://github.com/AdeebHaris/libris',
+    accent: 'plum',
+  },
+  {
+    id: 'cm-kerala-grievance',
+    title: 'Public Grievance Redressal Portal',
+    subtitle: 'Full-Stack Civic Workflow & Analytics Prototype',
+    description:
+      'End-to-end public grievance portal prototype featuring multi-department ticket routing, real-time status tracking, administrative dashboards, and RESTful API integration deployed across Vercel and Render.',
+    categories: ['Full-Stack'],
+    tech: ['TypeScript', 'React', 'Node.js', 'Express', 'Tailwind CSS'],
+    highlight: 'Live Full-Stack Deployment',
+    githubUrl: 'https://github.com/AdeebHaris/cm_kerala_grievance',
+    liveUrl: 'https://cm-kerala-grievance.vercel.app',
+    accent: 'forest',
+  },
+  {
+    id: 'botnet-dga',
+    title: 'Botnet DGA Classifier',
+    subtitle: 'Hybrid Transformer–CNN with Semi-Supervised Learning',
+    description:
+      'Designed a hybrid Transformer–CNN architecture with hybrid embeddings to classify DGA-generated botnet domains. Applied semi-supervised learning over unlabeled domain traffic to boost real-world cybersecurity robustness.',
+    categories: ['AI & ML', 'Research'],
+    tech: ['PyTorch', 'Transformers', 'CNN', 'Semi-Supervised Learning', 'Python'],
+    highlight: '92.1% Classification Accuracy',
+    accent: 'amber',
+  },
+  {
+    id: 'gnn-mds-nitc',
+    title: 'GNN for Minimum Dominating Set',
+    subtitle: 'Exploratory Research on Chordal Graphs · NIT Calicut',
+    description:
+      'Tackled a largely unexplored combinatorial optimization problem using Graph Convolutional Networks to approximate NP-hard Minimum Dominating Sets on chordal graphs. Engineered topological node features (clustering coefficients, maximal cliques, triangle density, 2-hop metrics) for message-passing layers.',
+    categories: ['AI & ML', 'Research'],
+    tech: ['PyTorch', 'GCN', 'Graph Theory', 'NetworkX', 'Python'],
+    highlight: '87.17% Approximation Accuracy',
+    statusNote: 'Initial research exploration (constrained by internship duration)',
+    accent: 'slate',
+  },
+  {
+    id: 'plant-disease-agentic',
+    title: 'Agentic Plant Disease Advisor',
+    subtitle: 'Multimodal Advisory System with Explainable AI',
+    description:
+      'Agentic AI multimodal system for automated plant disease diagnosis combining visual leaf inspection with Explainable AI (XAI) attributions, multilingual farmer advisory, and edge-ready inference.',
+    categories: ['AI & ML', 'Research'],
+    tech: ['PyTorch', 'Agentic AI', 'Multimodal ML', 'XAI', 'Edge AI', 'Python'],
+    highlight: 'XAI · Multilingual · Edge Ready',
+    accent: 'forest',
+  },
+  {
+    id: 'face-sketch-siamese',
+    title: 'Forensic Face Sketch Matcher',
+    subtitle: 'Cross-Modal Identification via Siamese Neural Network',
+    description:
+      'Deep metric learning pipeline using a Siamese Network to compare hand-drawn forensic face sketches against real photographic mugshots, improving suspect identification in criminal investigations.',
+    categories: ['AI & ML', 'Research'],
+    tech: ['PyTorch', 'Siamese Network', 'Computer Vision', 'Metric Learning', 'Python'],
+    highlight: 'Cross-Modal Metric Learning',
+    accent: 'cobalt',
+  },
+];
+
+export const MORE_GITHUB_PROJECTS: CompactRepoItem[] = [
+  {
+    name: 'iLovePDF Clone',
+    description: 'Clean, responsive document utility suite built with React & Vite.',
+    tech: ['React', 'JavaScript', 'Vite'],
+    githubUrl: 'https://github.com/AdeebHaris/iLovePDF_Clone',
+    liveUrl: 'https://i-love-pdf-clone.vercel.app',
+  },
+  {
+    name: 'ProjectFair (MERN)',
+    description: 'Full-stack student project showcase platform with auth & REST API.',
+    tech: ['React', 'Node.js', 'Express', 'MongoDB'],
+    githubUrl: 'https://github.com/AdeebHaris/ProjectFair-fe',
+  },
+  {
+    name: 'Ekart Storefront',
+    description: 'Responsive e-commerce storefront with cart and product filtering.',
+    tech: ['React', 'JavaScript', 'CSS'],
+    githubUrl: 'https://github.com/AdeebHaris/Ekart',
+    liveUrl: 'https://ekart-woad-one.vercel.app',
+  },
+  {
+    name: 'MediaPlayer Full-Stack',
+    description: 'Video/audio playlist manager with persistent backend storage.',
+    tech: ['React', 'Node.js', 'Express'],
+    githubUrl: 'https://github.com/AdeebHaris/Mediaplayer-fe',
+    liveUrl: 'https://mediaplayer-fe.vercel.app',
+  },
+];
+
+export const EXPERIENCES: ExperienceItem[] = [
+  {
+    role: 'Software Developer Intern',
+    organization: 'Full-Stack Product Engineering',
+    period: '05/2025 – 08/2025',
+    type: 'Industry',
+    highlights: [
+      'Architected CraveKart, a full-stack food ordering platform using React 19, TypeScript, Node.js, Express, and PostgreSQL.',
+      'Implemented real-time order tracking powered by Server-Sent Events (SSE) and interactive Google Maps integration.',
+      'Built secure JWT & Auth0 authentication, centralized Redux Toolkit state management, and responsive Tailwind CSS interfaces.',
+    ],
+    tech: ['React 19', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'SSE', 'Auth0', 'Redux Toolkit'],
+  },
+  {
+    role: 'Research Intern',
+    organization: 'NIT Calicut',
+    period: '04/2025 – 06/2025',
+    type: 'Research',
+    highlights: [
+      'Explored an almost untouched research area: applying Graph Convolutional Networks (GCN) to approximate the NP-hard Minimum Dominating Set problem on chordal graphs, reaching 87.17% accuracy in initial experiments before internship time limits.',
+      'Engineered topological graph features—clustering coefficients, maximal clique counts, triangle density, and 2-hop neighborhood metrics—for expressive message-passing node embeddings.',
+    ],
+    tech: ['PyTorch', 'Graph Neural Networks', 'Python', 'NetworkX', 'Chordal Graphs'],
+  },
+  {
+    role: 'Full Stack Developer Intern',
+    organization: 'Luminar Technolab',
+    period: '04/2023 – 11/2023',
+    type: 'Industry',
+    highlights: [
+      'Developed responsive MERN & MEAN stack web applications using React and Angular paired with Node.js & Express backends.',
+      'Built RESTful APIs, authentication flows, and database-backed CRUD interfaces across multiple full-stack projects.',
+    ],
+    tech: ['React', 'Angular', 'Node.js', 'Express', 'MongoDB', 'JavaScript'],
+  },
+];
+
+export const EDUCATION: EducationItem[] = [
+  {
+    degree: 'Master of Technology (M.Tech) in Artificial Intelligence',
+    institution: 'APJ Abdul Kalam Technological University',
+    period: '07/2024 – Present',
+    cgpa: '9.07',
+    focus: 'Deep Learning, Graph Neural Networks, RAG & Agentic AI Systems',
+  },
+  {
+    degree: 'Master of Science (M.Sc) in Computer Science',
+    institution: 'University of Calicut',
+    period: '06/2021 – 06/2023',
+    cgpa: '8.28',
+    focus: 'Algorithms, Machine Learning, Databases & Software Engineering',
+  },
+];
+
+export const SKILL_GROUPS: SkillGroup[] = [
+  {
+    title: 'AI, ML & Retrieval',
+    description: 'Deep learning architectures, vector search, and agentic LLM workflows',
+    skills: [
+      'PyTorch',
+      'Graph Neural Networks (GNN)',
+      'FAISS Vector Search',
+      'RAG & Sentence-Transformers',
+      'Groq LLM API',
+      'Explainable AI (XAI)',
+      'Siamese Networks',
+      'Transformers & CNNs',
+    ],
+  },
+  {
+    title: 'Frontend Engineering',
+    description: 'Type-safe, responsive, high-craft user interfaces',
+    skills: [
+      'React 19',
+      'Angular',
+      'TypeScript',
+      'JavaScript (ES6+)',
+      'Redux Toolkit',
+      'Tailwind CSS',
+      'Vite',
+      'HTML5 / CSS3',
+    ],
+  },
+  {
+    title: 'Backend & Databases',
+    description: 'Scalable APIs, real-time streaming, and relational/NoSQL data',
+    skills: [
+      'FastAPI',
+      'Node.js',
+      'Express.js',
+      'PostgreSQL',
+      'MongoDB',
+      'Server-Sent Events (SSE)',
+      'JWT & Auth0',
+      'REST APIs',
+    ],
+  },
+  {
+    title: 'Core Languages & CS',
+    description: 'Strong algorithmic foundation and systems thinking',
+    skills: ['Python', 'TypeScript', 'JavaScript', 'SQL', 'C', 'Graph Algorithms', 'Git & GitHub'],
+  },
+];
