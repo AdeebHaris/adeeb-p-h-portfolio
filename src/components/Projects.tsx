@@ -2,8 +2,6 @@ import { useState } from 'react';
 import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
 import { ArrowUpRight, Github, Globe, Info } from 'lucide-react';
 import {
-  MORE_GITHUB_PROJECTS,
-  PROFILE,
   PROJECTS,
   type ProjectCategory,
 } from '../data/portfolioData';
@@ -179,69 +177,6 @@ export function Projects() {
             </AnimatePresence>
           </div>
         </LayoutGroup>
-
-        {/* Compact Open Source Strip (No Boxes) */}
-        <div className="mt-14">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
-            <h3 className="font-mono text-xs uppercase tracking-[0.16em] text-zinc-400">
-              Additional Open-Source Repositories
-            </h3>
-            <a
-              href={PROFILE.github}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1 text-xs font-semibold text-amber-300 hover:underline"
-            >
-              View all 22+ on GitHub
-              <ArrowUpRight className="w-3.5 h-3.5" />
-            </a>
-          </div>
-
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 border-t border-white/10 pt-6">
-            {MORE_GITHUB_PROJECTS.map((repo) => (
-              <div
-                key={repo.name}
-                className="flex flex-col justify-between"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2">
-                    <h4 className="font-semibold text-sm text-white">
-                      {repo.name}
-                    </h4>
-                    <div className="flex items-center gap-2">
-                      {repo.liveUrl && (
-                        <a
-                          href={repo.liveUrl}
-                          target="_blank"
-                          rel="noreferrer"
-                          aria-label={`${repo.name} Live Demo`}
-                          className="text-amber-400 hover:text-amber-300"
-                        >
-                          <Globe className="w-3.5 h-3.5" />
-                        </a>
-                      )}
-                      <a
-                        href={repo.githubUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label={`${repo.name} GitHub`}
-                        className="text-zinc-400 hover:text-white"
-                      >
-                        <Github className="w-3.5 h-3.5" />
-                      </a>
-                    </div>
-                  </div>
-                  <p className="text-xs text-zinc-400 mt-1.5 leading-relaxed">
-                    {repo.description}
-                  </p>
-                </div>
-                <p className="font-mono text-[10px] text-zinc-500 mt-3">
-                  {repo.tech.join(' · ')}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   );
