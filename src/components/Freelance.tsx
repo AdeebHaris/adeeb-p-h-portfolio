@@ -9,7 +9,7 @@ export function Freelance() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div className="space-y-2">
             <p className="font-mono text-xs uppercase tracking-[0.18em] text-amber-400 font-medium">
-              Private Client Work
+              Private Builds
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
               Freelance Works
