@@ -131,7 +131,7 @@ export function Projects() {
               </div>
 
               {/* Description & Stack */}
-              <div className="md:col-span-6 space-y-3">
+              <div className="md:col-span-5 space-y-3">
                 <p className="text-sm text-zinc-300 leading-relaxed">
                   {project.description}
                 </p>
@@ -149,19 +149,7 @@ export function Projects() {
               </div>
 
               {/* Links */}
-              <div className="md:col-span-2 flex md:flex-col md:items-end gap-4 md:gap-2.5 pt-1">
-                {project.liveUrl && (
-                  <a
-                    href={project.liveUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1 text-xs font-semibold text-amber-300 hover:underline"
-                  >
-                    <Globe className="w-3.5 h-3.5" />
-                    Live Demo
-                    <ArrowUpRight className="w-3.5 h-3.5" />
-                  </a>
-                )}
+              <div className="md:col-span-3 flex flex-wrap md:flex-nowrap items-center md:justify-end gap-4 pt-1 whitespace-nowrap">
                 {project.githubUrl && (
                   <a
                     href={project.githubUrl}
@@ -171,6 +159,18 @@ export function Projects() {
                   >
                     <Github className="w-3.5 h-3.5" />
                     Source
+                  </a>
+                )}
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1 px-3 py-1.5 bg-amber-400/10 hover:bg-amber-400/20 border border-amber-400/30 text-xs font-semibold text-amber-300 transition-colors"
+                  >
+                    <Globe className="w-3.5 h-3.5" />
+                    Live Demo
+                    <ArrowUpRight className="w-3.5 h-3.5" />
                   </a>
                 )}
               </div>
