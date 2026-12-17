@@ -1,6 +1,6 @@
 import { useState, type MouseEvent } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowDown, FileDown, WandSparkles } from 'lucide-react';
+import { ArrowDown, FileDown, MousePointer2 } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 
 export function Hero() {
@@ -98,14 +98,14 @@ export function Hero() {
                 className="absolute inset-0 w-full h-full object-cover object-top transition-opacity duration-150"
               />
 
-              {/* Custom Wand Pointer Cursor */}
+              {/* Simple Modern Pointer Cursor */}
               {cursor.active && (
                 <div
                   aria-hidden="true"
                   style={{ left: `${cursor.x}%`, top: `${cursor.y}%` }}
-                  className="pointer-events-none absolute -translate-x-1 -translate-y-1 text-amber-300 drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)]"
+                  className="pointer-events-none absolute -translate-x-0.5 -translate-y-0.5 drop-shadow-[0_2px_6px_rgba(0,0,0,0.75)]"
                 >
-                  <WandSparkles className="w-6 h-6 -rotate-12" />
+                  <MousePointer2 className="w-5 h-5 text-zinc-950 fill-amber-400" />
                 </div>
               )}
             </div>
