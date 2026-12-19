@@ -27,14 +27,22 @@ export function ContactFooter() {
               Open to AI/ML engineering roles, full-stack product teams, and research
               collaborations.
             </p>
-            <div className="pt-2">
+            <div className="pt-2 flex flex-wrap gap-3">
               <a
-                href={PROFILE.resumePath}
-                download="ADEEB_P_H__Resume.pdf"
+                href={PROFILE.resumeFullStackUrl}
+                download="ADEEB_P_H__FullStack_Resume.pdf"
                 className="inline-flex items-center gap-2 px-5 py-2.5 bg-amber-400 hover:bg-amber-300 text-xs font-semibold text-zinc-950 transition-colors"
               >
                 <FileDown className="w-4 h-4" />
-                Download Resume (PDF)
+                Full-Stack CV (PDF)
+              </a>
+              <a
+                href={PROFILE.resumeAiUrl}
+                download="ADEEB_P_H__AI_ML_Resume.pdf"
+                className="inline-flex items-center gap-2 px-5 py-2.5 bg-transparent hover:bg-white/[0.04] border border-white/20 text-xs font-semibold text-zinc-100 transition-colors"
+              >
+                <FileDown className="w-4 h-4 text-amber-400" />
+                AI/ML CV (PDF)
               </a>
             </div>
           </div>

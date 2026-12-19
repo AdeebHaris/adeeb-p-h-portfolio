@@ -52,14 +52,23 @@ export function Hero() {
                 <ArrowDown className="w-4 h-4" />
               </a>
 
-              <a
-                href={PROFILE.resumePath}
-                download="ADEEB_P_H__Resume.pdf"
-                className="inline-flex items-center gap-2 px-5 py-3 bg-transparent hover:bg-white/[0.04] text-zinc-100 font-medium text-sm border border-white/20 transition-colors"
-              >
-                <FileDown className="w-4 h-4 text-amber-400" />
-                Download CV
-              </a>
+              <div className="inline-flex items-center border border-white/20 divide-x divide-white/15 text-sm">
+                <a
+                  href={PROFILE.resumeFullStackUrl}
+                  download="ADEEB_P_H__FullStack_Resume.pdf"
+                  className="inline-flex items-center gap-2 px-4 py-3 bg-transparent hover:bg-white/[0.04] text-zinc-100 font-medium transition-colors"
+                >
+                  <FileDown className="w-4 h-4 text-amber-400" />
+                  Full-Stack CV
+                </a>
+                <a
+                  href={PROFILE.resumeAiUrl}
+                  download="ADEEB_P_H__AI_ML_Resume.pdf"
+                  className="inline-flex items-center gap-2 px-4 py-3 bg-transparent hover:bg-white/[0.04] text-zinc-100 font-medium transition-colors"
+                >
+                  AI/ML CV
+                </a>
+              </div>
             </div>
           </motion.div>
 

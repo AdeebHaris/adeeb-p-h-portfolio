@@ -61,15 +61,26 @@ export function Navbar() {
             <Linkedin className="w-4 h-4" />
           </a>
           <span className="h-4 w-px bg-white/10" />
-          <a
-            href={PROFILE.resumePath}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-amber-300 hover:text-amber-200 transition-colors"
-          >
-            <FileDown className="w-3.5 h-3.5" />
-            Resume
-          </a>
+          <div className="inline-flex items-center gap-2 text-xs font-mono">
+            <FileDown className="w-3.5 h-3.5 text-amber-300" />
+            <a
+              href={PROFILE.resumeFullStackUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="font-semibold text-amber-300 hover:text-amber-200 transition-colors"
+            >
+              FS CV
+            </a>
+            <span className="text-zinc-600">/</span>
+            <a
+              href={PROFILE.resumeAiUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="font-semibold text-amber-300 hover:text-amber-200 transition-colors"
+            >
+              AI CV
+            </a>
+          </div>
         </div>
       </div>
 
