@@ -66,7 +66,7 @@ export const PROFILE = {
   github: 'https://github.com/AdeebHaris',
   linkedin: 'https://www.linkedin.com/in/adeeb-p-h',
   resumePath: '/ADEEB_P_H__ResumeF.pdf',
-  resumeAiUrl: '/ADEEB_P_H__Resume.pdf',
+  resumeAiUrl: '/ADEEB_P_H__Resume1.pdf',
   resumeFullStackUrl: '/ADEEB_P_H__ResumeF.pdf',
   location: 'Kerala, India',
   availability: 'Open to AI / ML & Full-Stack Roles',
