@@ -194,12 +194,12 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: 'cm-kerala-grievance',
     title: 'Public Grievance Redressal Portal',
-    subtitle: 'Full-Stack Civic Workflow & Analytics Prototype',
+    subtitle: 'AI-Assisted Civic Triage & Workflow Platform',
     description:
-      'End-to-end public grievance portal prototype featuring multi-department ticket routing, real-time status tracking, administrative dashboards, and RESTful API integration deployed across Vercel and Render.',
-    categories: ['Full-Stack'],
-    tech: ['TypeScript', 'React', 'Node.js', 'Express', 'Tailwind CSS'],
-    highlight: 'Live Full-Stack Deployment',
+      'Built an AI-assisted civic grievance portal using React 19, TypeScript, FastAPI, and PostgreSQL 18 across 25 REST endpoints, 8 relational tables, and 3 RBAC roles. Integrated Groq (openai/gpt-oss-120b) with a 3-tier fallback pipeline and hybrid Jaccard + LLM duplicate detection to automate triage across 14 districts and 10 departments with AI-locked prioritization.',
+    categories: ['Full-Stack', 'AI & ML'],
+    tech: ['React 19', 'TypeScript', 'FastAPI', 'PostgreSQL', 'Groq AI', 'Alembic', 'Tailwind CSS'],
+    highlight: '25 APIs · 8 Tables · Groq AI · FastAPI',
     githubUrl: 'https://github.com/AdeebHaris/cm_kerala_grievance',
     liveUrl: 'https://cm-kerala-grievance.vercel.app',
     accent: 'forest',
