@@ -1,6 +1,7 @@
 import { DotMatrixBackground } from './components/DotMatrixBackground';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
+import { Metrics } from './components/Metrics';
 import { Projects } from './components/Projects';
 import { Freelance } from './components/Freelance';
 import { Experience } from './components/Experience';
@@ -14,6 +15,7 @@ export function App() {
       <Navbar />
       <main>
         <Hero />
+        <Metrics />
         <Projects />
         <Freelance />
         <Experience />
