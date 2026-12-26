@@ -11,6 +11,7 @@ const FILTERS: Array<'All' | ProjectCategory> = ['All', 'AI & ML', 'Full-Stack',
 const PRIORITY_ORDER: Record<'All' | ProjectCategory, string[]> = {
   All: [],
   'AI & ML': [
+    'finbase-rag',
     'botnet-dga',
     'plant-disease-agentic',
     'face-sketch-siamese',
@@ -21,8 +22,9 @@ const PRIORITY_ORDER: Record<'All' | ProjectCategory, string[]> = {
   ],
   'Full-Stack': [
     'cravekart',
-    'cm-kerala-grievance',
     'libris',
+    'finbase-rag',
+    'cm-kerala-grievance',
     'nyayapredict',
   ],
   Research: ['botnet-dga', 'gnn-mds-nitc', 'plant-disease-agentic', 'face-sketch-siamese'],

@@ -148,6 +148,28 @@ export const PROJECTS: ProjectItem[] = [
     accent: 'plum',
   },
   {
+    id: 'finbase-rag',
+    title: 'FinBase RAG Assistant',
+    subtitle: 'Grounded Financial Customer Support Chatbot',
+    description:
+      'Citation-backed RAG assistant indexing 6 FinBase policy PDFs (183 chunks) via hybrid ChromaDB ONNX (all-MiniLM-L6-v2) + BM25 RRF retrieval. Features section/table expansion, metadata-only citations, safe abstention, dual-provider LLM fallback (Gemini / Groq), and a 30-question evaluation suite running within 293 MB RSS on Render.',
+    categories: ['AI & ML', 'Full-Stack'],
+    tech: [
+      'Python',
+      'FastAPI',
+      'ChromaDB',
+      'ONNX',
+      'BM25',
+      'Gemini & Groq',
+      'React 19',
+      'Pytest',
+    ],
+    highlight: 'Live on Render · 1.00 Tuning / 0.93 Held-Out R@4',
+    githubUrl: 'https://github.com/AdeebHaris/finbase-customer-support-assistant',
+    liveUrl: 'https://finbase-customer-support-assistant-gfwb.onrender.com',
+    accent: 'forest',
+  },
+  {
     id: 'nyayapredict',
     title: 'NyayaPredict',
     subtitle: 'Legal Precedent Retrieval & RAG Intelligence System',
