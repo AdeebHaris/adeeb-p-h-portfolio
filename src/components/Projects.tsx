@@ -12,13 +12,13 @@ const PRIORITY_ORDER: Record<'All' | ProjectCategory, string[]> = {
   All: [],
   'AI & ML': [
     'finbase-rag',
-    'botnet-dga',
     'plant-disease-agentic',
-    'face-sketch-siamese',
-    'gnn-mds-nitc',
     'nyayapredict',
+    'gnn-mds-nitc',
+    'face-sketch-siamese',
     'cravekart',
     'libris',
+    'botnet-dga',
   ],
   'Full-Stack': [
     'cravekart',
@@ -27,7 +27,7 @@ const PRIORITY_ORDER: Record<'All' | ProjectCategory, string[]> = {
     'cm-kerala-grievance',
     'nyayapredict',
   ],
-  Research: ['botnet-dga', 'gnn-mds-nitc', 'plant-disease-agentic', 'face-sketch-siamese'],
+  Research: ['plant-disease-agentic', 'gnn-mds-nitc', 'face-sketch-siamese', 'botnet-dga'],
 };
 
 export function Projects() {

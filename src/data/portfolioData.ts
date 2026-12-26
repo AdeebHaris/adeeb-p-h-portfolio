@@ -205,17 +205,6 @@ export const PROJECTS: ProjectItem[] = [
     accent: 'forest',
   },
   {
-    id: 'botnet-dga',
-    title: 'Botnet DGA Classifier',
-    subtitle: 'Hybrid Transformer–CNN with Semi-Supervised Learning',
-    description:
-      'Designed a hybrid Transformer–CNN architecture with hybrid embeddings to classify DGA-generated botnet domains. Applied semi-supervised learning over unlabeled domain traffic to boost real-world cybersecurity robustness.',
-    categories: ['AI & ML', 'Research'],
-    tech: ['PyTorch', 'Transformers', 'CNN', 'Semi-Supervised Learning', 'Python'],
-    highlight: '92.1% Classification Accuracy',
-    accent: 'amber',
-  },
-  {
     id: 'gnn-mds-nitc',
     title: 'GNN for Minimum Dominating Set',
     subtitle: 'Exploratory Research on Chordal Graphs · NIT Calicut',
@@ -248,6 +237,17 @@ export const PROJECTS: ProjectItem[] = [
     tech: ['PyTorch', 'Siamese Network', 'Computer Vision', 'Metric Learning', 'Python'],
     highlight: 'Cross-Modal Metric Learning',
     accent: 'cobalt',
+  },
+  {
+    id: 'botnet-dga',
+    title: 'Botnet DGA Classifier',
+    subtitle: 'Hybrid Transformer–CNN with Semi-Supervised Learning',
+    description:
+      'Designed a hybrid Transformer–CNN architecture with hybrid embeddings to classify DGA-generated botnet domains. Applied semi-supervised learning over unlabeled domain traffic to boost real-world cybersecurity robustness.',
+    categories: ['AI & ML', 'Research'],
+    tech: ['PyTorch', 'Transformers', 'CNN', 'Semi-Supervised Learning', 'Python'],
+    highlight: '92.1% Classification Accuracy',
+    accent: 'amber',
   },
 ];
 
