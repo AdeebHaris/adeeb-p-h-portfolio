@@ -53,10 +53,10 @@ export function Metrics() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
           <div className="space-y-2">
             <p className="font-mono text-xs uppercase tracking-[0.18em] text-amber-400 font-medium">
-              Verified Benchmarks
+              Track Record
             </p>
             <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight">
-              By the Numbers
+              Impact &amp; Scale
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-zinc-400 max-w-md">
